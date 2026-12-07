@@ -1366,7 +1366,7 @@ yyreduce:
 
   case 36: /* ecuacion: expresion '=' expresion ';'  */
 #line 234 "modana_y.y"
-                                      {guardar_ec(new_ast((yyvsp[-3].a),'=',(yyvsp[-1].a))); indice_ec++;}
+                                      {guardar_ec(new_ast((yyvsp[-3].a),'-',(yyvsp[-1].a))); indice_ec++;}
 #line 1371 "modana_y.tab.c"
     break;
 

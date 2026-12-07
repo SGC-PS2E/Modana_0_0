@@ -231,7 +231,7 @@ specification
 
 
 ecuacion
-	: expresion '=' expresion ';' {guardar_ec(new_ast($1,'=',$3)); indice_ec++;}
+	: expresion '=' expresion ';' {guardar_ec(new_ast($1,'-',$3)); indice_ec++;}
 	;
 
 

@@ -258,10 +258,7 @@ double* enviar_a_evaluar() {
 	for (int i = 0; i < num_equations; i++) {
 		struct ast* eq = vector_equations[i];
 
-		double val_izq = evaluate(eq->l);
-		double val_der = evaluate(eq->r);
-
-		double residuo = val_izq - val_der;
+		double residuo = evaluate(eq);
 		residuo_vector[i] = residuo;
 	}
 	return residuo_vector;
